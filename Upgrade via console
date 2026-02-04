@@ -1,0 +1,12 @@
+#corrupt firmware
+#expired license
+#download the firmware want to use in the fortigate in the support fortinet
+#rename the file to "image.out"
+#put the file in the TFTP folder
+#connect the console cable to the fortigate before booting up
+#open the terminal and access the console of the fortigate
+#power on the fortigate then wait for the prompt to press any key to go the booting system of the fortigate
+#press T to trasfer the firmware
+#wait for the process the press D to save the firmware in the device
+#go to the web gui of the fortigate to access
+#upload the back up file to restore the configuration
